@@ -1,0 +1,22 @@
+# Roblox / Studio
+*.rbxl
+*.rbxlx
+*.osdb
+*.obj
+
+# Rojo
+sourcemap.json
+
+# Packages (if applicable in future)
+node_modules/
+_Index/
+wally_index/
+
+# System
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+
+# User specific
+.vscode/
